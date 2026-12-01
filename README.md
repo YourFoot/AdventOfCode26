@@ -1,7 +1,7 @@
 # AdventOfCode26
 my attempt at this years advent of code using a custom isa emulator written in python
-
-i wrote this emulator in early 2024, heavily based off of Paul law's relay computer, which is based off of the RC-3, which is is based off of Dr Harry porter's relay computer
+-------------------------------------------------
+i wrote this emulator in early 2024, heavily based off of Paul law's relay computer, which is based off of the RC-3, which is is based off of Dr Harry porter's relay computer.
 the following is the original readme:
 -------------------------------------------------
 Hello! this document explains the instruction set and architecture of the D.R.A.G.O.N. C.64 emulator
@@ -199,4 +199,4 @@ Instructions!!!
     11111101  Mult
     11111110  Shl
     11111111  Rot
--------------------------------------------------
+
