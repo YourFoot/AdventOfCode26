@@ -200,3 +200,5 @@ Instructions!!!
     11111110  Shl
     11111111  Rot
 
+--
+each solution is included as a load() command to be pasted in place of the hello world example in the emulator
